@@ -17,6 +17,13 @@ fixed catalogue — DNS, TCP, RFB handshake, auth, first frame — and never
 addresses, passwords, screen contents, or text you composed. If you want to know
 exactly what it contains before you post it, read it; it is plain text.
 
+## Contributions made with agents are welcome
+
+Use a coding agent for the code, the issue or the pull request, as much as you
+like. Point it at [`AGENTS.md`](AGENTS.md) first. The bar is the same as for
+any other change: it does what the description says, and the checks below were
+really run.
+
 ## Before you open a pull request
 
 ### 1. Behaviour changes need a spec
